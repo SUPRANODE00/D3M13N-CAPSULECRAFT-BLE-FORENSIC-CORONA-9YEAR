@@ -1,0 +1,80 @@
+{
+  "rows": 100,
+  "unique_hashed_devices": 43,
+  "time_start": "2026-12-17T07:58:34.548Z",
+  "time_end": "2026-12-17T07:58:44.579Z",
+  "rssi_dbm": {
+    "min": -102,
+    "max": -47,
+    "mean": -90.69,
+    "median": -92.0,
+    "stdev": 8.0
+  },
+  "names": {
+    "GuangJi2017": 28,
+    "": 66,
+    "Q-Series Soundbar": 1,
+    "Anona IPC 68EC": 1,
+    "ND126": 1,
+    "Anona IPC E757": 3
+  },
+  "manufacturers": {
+    "Telink Semiconductor Co. Ltd": 28,
+    "Apple, Inc.": 56,
+    "Samsung Electronics Co. Ltd.": 9,
+    "70mai Co.,Ltd.": 4,
+    "Unknown (0x6B53)": 2,
+    "": 1
+  },
+  "connectable": {
+    "true": 59,
+    "false": 41
+  },
+  "per_device_counts_top": [
+    [
+      "6f64462553086d8f",
+      10
+    ],
+    [
+      "27440000861db94a",
+      7
+    ],
+    [
+      "c529a0b2d7d47849",
+      7
+    ],
+    [
+      "db3feb8bd3fe5ba3",
+      7
+    ],
+    [
+      "d493798db127d67f",
+      6
+    ],
+    [
+      "50bb6b5cb25ed982",
+      5
+    ],
+    [
+      "a076112d132a2a9d",
+      5
+    ],
+    [
+      "259588ca68f1e99c",
+      4
+    ],
+    [
+      "8b9daebbf01b90d9",
+      3
+    ],
+    [
+      "ed366e7b98fca8e2",
+      3
+    ]
+  ],
+  "timeline_per_minute": {
+    "2026-12-17T07:58": 100
+  },
+  "original_sha256": "f3ddff180ee3cced300ffe6857e9338c422060cca6045c87e740f4047c74d3fa",
+  "sanitized_sha256": "f4436395af45ba1fcbac6e10f074b461da653aa8f879bcdd312b523425554556"
+}

@@ -1,0 +1,101 @@
+timestamp_iso,device_hash,name,rssi_dbm,rssi_peak_dbm,manufacturer,manufacturer_company_id_hex,service_uuids,is_connectable,tx_power_dbm
+2026-12-17T07:58:34.548Z,139c63d37fa65458,GuangJi2017,-92,-92,Telink Semiconductor Co. Ltd,0x0211,,true,
+2026-12-17T07:58:34.548Z,ab05d2e12c48a07e,GuangJi2017,-94,-94,Telink Semiconductor Co. Ltd,0x0211,,true,
+2026-12-17T07:58:34.548Z,1ff3f547b592a8db,GuangJi2017,-97,-97,Telink Semiconductor Co. Ltd,0x0211,,true,
+2026-12-17T07:58:35.121Z,292b8d31edcc5ab5,GuangJi2017,-96,-96,Telink Semiconductor Co. Ltd,0x0211,,true,
+2026-12-17T07:58:35.121Z,91488631ded9fcf2,GuangJi2017,-92,-92,Telink Semiconductor Co. Ltd,0x0211,,true,
+2026-12-17T07:58:35.659Z,ef3088152927727c,GuangJi2017,-92,-92,Telink Semiconductor Co. Ltd,0x0211,,true,
+2026-12-17T07:58:35.659Z,81c215766a6dd950,,-92,-92,"Apple, Inc.",0x004C,,false,
+2026-12-17T07:58:35.659Z,b97e8adaae950f9b,Q-Series Soundbar,-100,-100,Samsung Electronics Co. Ltd.,0x0075,,true,
+2026-12-17T07:58:35.659Z,1a50f8d12fd0ff5b,,-92,-92,"Apple, Inc.",0x004C,,false,
+2026-12-17T07:58:35.659Z,8e3a95c7cbe5f4ec,GuangJi2017,-83,-83,Telink Semiconductor Co. Ltd,0x0211,,true,
+2026-12-17T07:58:35.659Z,8d4eb15ad969e7e1,GuangJi2017,-92,-92,Telink Semiconductor Co. Ltd,0x0211,,true,
+2026-12-17T07:58:36.363Z,dc2bc389de2ea3f2,GuangJi2017,-79,-79,Telink Semiconductor Co. Ltd,0x0211,,true,
+2026-12-17T07:58:36.363Z,d8601704c51dda85,Anona IPC 68EC,-95,-95,"70mai Co.,Ltd.",0x0909,,true,
+2026-12-17T07:58:36.363Z,a29b7a96b4b39260,,-102,-102,Samsung Electronics Co. Ltd.,0x0075,,false,
+2026-12-17T07:58:37.112Z,b95f5f75e23bc2e9,GuangJi2017,-92,-92,Telink Semiconductor Co. Ltd,0x0211,,true,
+2026-12-17T07:58:35.121Z,ffdb514968ea61a6,GuangJi2017,-88,-88,Telink Semiconductor Co. Ltd,0x0211,,true,
+2026-12-17T07:58:37.112Z,ffdb514968ea61a6,GuangJi2017,-91,-88,Telink Semiconductor Co. Ltd,0x0211,,true,
+2026-12-17T07:58:34.548Z,62653461b9bf8209,GuangJi2017,-78,-76,Telink Semiconductor Co. Ltd,0x0211,,true,
+2026-12-17T07:58:37.112Z,62653461b9bf8209,GuangJi2017,-76,-76,Telink Semiconductor Co. Ltd,0x0211,,true,
+2026-12-17T07:58:37.112Z,675fe87e5cc9ccfc,GuangJi2017,-86,-86,Telink Semiconductor Co. Ltd,0x0211,,true,
+2026-12-17T07:58:37.112Z,af3ae6a6199b9c6d,GuangJi2017,-86,-86,Telink Semiconductor Co. Ltd,0x0211,,true,
+2026-12-17T07:58:34.548Z,8b9daebbf01b90d9,,-99,-91,"Apple, Inc.",0x004C,,true,15
+2026-12-17T07:58:36.363Z,8b9daebbf01b90d9,,-97,-91,"Apple, Inc.",0x004C,,true,15
+2026-12-17T07:58:37.863Z,8b9daebbf01b90d9,,-91,-91,"Apple, Inc.",0x004C,,true,15
+2026-12-17T07:58:37.112Z,5357a2574d9b3f1e,,-47,-47,Unknown (0x6B53),0x6B53,,true,
+2026-12-17T07:58:38.565Z,5357a2574d9b3f1e,,-49,-47,Unknown (0x6B53),0x6B53,,true,
+2026-12-17T07:58:38.565Z,2cf88ed6fb74e720,GuangJi2017,-92,-92,Telink Semiconductor Co. Ltd,0x0211,,true,
+2026-12-17T07:58:38.565Z,184a8245f012cb65,GuangJi2017,-91,-91,Telink Semiconductor Co. Ltd,0x0211,,true,
+2026-12-17T07:58:38.565Z,c0c629d4faa30744,GuangJi2017,-89,-89,Telink Semiconductor Co. Ltd,0x0211,,true,
+2026-12-17T07:58:39.300Z,6637822f0d607145,,-90,-90,"Apple, Inc.",0x004C,,false,
+2026-12-17T07:58:35.659Z,259588ca68f1e99c,,-95,-92,"Apple, Inc.",0x004C,,false,
+2026-12-17T07:58:37.112Z,259588ca68f1e99c,,-95,-92,"Apple, Inc.",0x004C,,false,
+2026-12-17T07:58:37.863Z,259588ca68f1e99c,,-92,-92,"Apple, Inc.",0x004C,,false,
+2026-12-17T07:58:39.300Z,259588ca68f1e99c,,-97,-92,"Apple, Inc.",0x004C,,false,
+2026-12-17T07:58:39.300Z,92013c8aa65d7d5b,ND126,-97,-97,,,0000feaf-0000-1000-8000-00805f9b34fb,true,
+2026-12-17T07:58:40.022Z,51e887e5fa71dbb7,GuangJi2017,-94,-94,Telink Semiconductor Co. Ltd,0x0211,,true,
+2026-12-17T07:58:34.548Z,27440000861db94a,,-96,-91,"Apple, Inc.",0x004C,,true,12
+2026-12-17T07:58:35.121Z,27440000861db94a,,-94,-91,"Apple, Inc.",0x004C,,true,12
+2026-12-17T07:58:35.659Z,27440000861db94a,,-92,-91,"Apple, Inc.",0x004C,,true,12
+2026-12-17T07:58:36.363Z,27440000861db94a,,-96,-91,"Apple, Inc.",0x004C,,true,12
+2026-12-17T07:58:37.112Z,27440000861db94a,,-91,-91,"Apple, Inc.",0x004C,,true,12
+2026-12-17T07:58:38.565Z,27440000861db94a,,-96,-91,"Apple, Inc.",0x004C,,true,12
+2026-12-17T07:58:40.022Z,27440000861db94a,,-92,-91,"Apple, Inc.",0x004C,,true,12
+2026-12-17T07:58:35.121Z,a8cef8085c3bbd52,GuangJi2017,-78,-78,Telink Semiconductor Co. Ltd,0x0211,,true,
+2026-12-17T07:58:40.022Z,a8cef8085c3bbd52,GuangJi2017,-85,-78,Telink Semiconductor Co. Ltd,0x0211,,true,
+2026-12-17T07:58:40.022Z,848982ca261350fe,GuangJi2017,-85,-85,Telink Semiconductor Co. Ltd,0x0211,,true,
+2026-12-17T07:58:40.022Z,6dd99c53ad668462,GuangJi2017,-89,-89,Telink Semiconductor Co. Ltd,0x0211,,true,
+2026-12-17T07:58:34.548Z,50bb6b5cb25ed982,,-92,-92,"Apple, Inc.",0x004C,,false,
+2026-12-17T07:58:36.363Z,50bb6b5cb25ed982,,-97,-92,"Apple, Inc.",0x004C,,false,
+2026-12-17T07:58:37.112Z,50bb6b5cb25ed982,,-98,-92,"Apple, Inc.",0x004C,,false,
+2026-12-17T07:58:37.863Z,50bb6b5cb25ed982,,-97,-92,"Apple, Inc.",0x004C,,false,
+2026-12-17T07:58:40.022Z,50bb6b5cb25ed982,,-99,-92,"Apple, Inc.",0x004C,,false,
+2026-12-17T07:58:34.548Z,c529a0b2d7d47849,,-89,-89,Samsung Electronics Co. Ltd.,0x0075,,false,
+2026-12-17T07:58:35.659Z,c529a0b2d7d47849,,-94,-89,Samsung Electronics Co. Ltd.,0x0075,,false,
+2026-12-17T07:58:36.363Z,c529a0b2d7d47849,,-90,-89,Samsung Electronics Co. Ltd.,0x0075,,false,
+2026-12-17T07:58:37.863Z,c529a0b2d7d47849,,-91,-89,Samsung Electronics Co. Ltd.,0x0075,,false,
+2026-12-17T07:58:38.565Z,c529a0b2d7d47849,,-90,-89,Samsung Electronics Co. Ltd.,0x0075,,false,
+2026-12-17T07:58:39.300Z,c529a0b2d7d47849,,-92,-89,Samsung Electronics Co. Ltd.,0x0075,,false,
+2026-12-17T07:58:40.022Z,c529a0b2d7d47849,,-89,-89,Samsung Electronics Co. Ltd.,0x0075,,false,
+2026-12-17T07:58:38.565Z,9bff5cb384e58136,GuangJi2017,-84,-81,Telink Semiconductor Co. Ltd,0x0211,,true,
+2026-12-17T07:58:41.757Z,9bff5cb384e58136,GuangJi2017,-81,-81,Telink Semiconductor Co. Ltd,0x0211,,true,
+2026-12-17T07:58:34.548Z,ed366e7b98fca8e2,,-95,-84,"Apple, Inc.",0x004C,,true,12
+2026-12-17T07:58:40.022Z,ed366e7b98fca8e2,,-84,-84,"Apple, Inc.",0x004C,,true,12
+2026-12-17T07:58:43.043Z,ed366e7b98fca8e2,,-84,-84,"Apple, Inc.",0x004C,,true,12
+2026-12-17T07:58:40.022Z,d9af9f83a51326a7,GuangJi2017,-91,-90,Telink Semiconductor Co. Ltd,0x0211,,true,
+2026-12-17T07:58:43.043Z,d9af9f83a51326a7,GuangJi2017,-90,-90,Telink Semiconductor Co. Ltd,0x0211,,true,
+2026-12-17T07:58:34.548Z,6f64462553086d8f,,-94,-90,"Apple, Inc.",0x004C,,true,0
+2026-12-17T07:58:35.659Z,6f64462553086d8f,,-95,-90,"Apple, Inc.",0x004C,,true,0
+2026-12-17T07:58:36.363Z,6f64462553086d8f,,-91,-90,"Apple, Inc.",0x004C,,true,0
+2026-12-17T07:58:37.112Z,6f64462553086d8f,,-94,-90,"Apple, Inc.",0x004C,,true,0
+2026-12-17T07:58:37.863Z,6f64462553086d8f,,-90,-90,"Apple, Inc.",0x004C,,true,0
+2026-12-17T07:58:38.565Z,6f64462553086d8f,,-92,-90,"Apple, Inc.",0x004C,,true,0
+2026-12-17T07:58:40.022Z,6f64462553086d8f,,-92,-90,"Apple, Inc.",0x004C,,true,0
+2026-12-17T07:58:41.757Z,6f64462553086d8f,,-95,-90,"Apple, Inc.",0x004C,,true,0
+2026-12-17T07:58:43.043Z,6f64462553086d8f,,-91,-90,"Apple, Inc.",0x004C,,true,0
+2026-12-17T07:58:44.579Z,6f64462553086d8f,,-92,-90,"Apple, Inc.",0x004C,,true,0
+2026-12-17T07:58:37.112Z,d493798db127d67f,,-95,-90,"Apple, Inc.",0x004C,,false,
+2026-12-17T07:58:37.863Z,d493798db127d67f,,-90,-90,"Apple, Inc.",0x004C,,false,
+2026-12-17T07:58:38.565Z,d493798db127d67f,,-93,-90,"Apple, Inc.",0x004C,,false,
+2026-12-17T07:58:39.300Z,d493798db127d67f,,-100,-90,"Apple, Inc.",0x004C,,false,
+2026-12-17T07:58:41.757Z,d493798db127d67f,,-95,-90,"Apple, Inc.",0x004C,,false,
+2026-12-17T07:58:44.579Z,d493798db127d67f,,-92,-90,"Apple, Inc.",0x004C,,false,
+2026-12-17T07:58:36.363Z,a076112d132a2a9d,,-89,-84,"Apple, Inc.",0x004C,,false,
+2026-12-17T07:58:37.863Z,a076112d132a2a9d,,-84,-84,"Apple, Inc.",0x004C,,false,
+2026-12-17T07:58:40.022Z,a076112d132a2a9d,,-90,-84,"Apple, Inc.",0x004C,,false,
+2026-12-17T07:58:41.757Z,a076112d132a2a9d,,-84,-84,"Apple, Inc.",0x004C,,false,
+2026-12-17T07:58:44.579Z,a076112d132a2a9d,,-93,-84,"Apple, Inc.",0x004C,,false,
+2026-12-17T07:58:34.548Z,db3feb8bd3fe5ba3,,-93,-84,"Apple, Inc.",0x004C,,false,
+2026-12-17T07:58:37.112Z,db3feb8bd3fe5ba3,,-87,-84,"Apple, Inc.",0x004C,,false,
+2026-12-17T07:58:38.565Z,db3feb8bd3fe5ba3,,-91,-84,"Apple, Inc.",0x004C,,false,
+2026-12-17T07:58:39.300Z,db3feb8bd3fe5ba3,,-84,-84,"Apple, Inc.",0x004C,,false,
+2026-12-17T07:58:40.022Z,db3feb8bd3fe5ba3,,-89,-84,"Apple, Inc.",0x004C,,false,
+2026-12-17T07:58:41.757Z,db3feb8bd3fe5ba3,,-84,-84,"Apple, Inc.",0x004C,,false,
+2026-12-17T07:58:44.579Z,db3feb8bd3fe5ba3,,-95,-84,"Apple, Inc.",0x004C,,false,
+2026-12-17T07:58:34.548Z,bb6d02e0b2e5bcdb,,-92,-92,"Apple, Inc.",0x004C,,false,
+2026-12-17T07:58:36.363Z,bb6d02e0b2e5bcdb,,-100,-92,"Apple, Inc.",0x004C,,false,
+2026-12-17T07:58:44.579Z,bb6d02e0b2e5bcdb,,-94,-92,"Apple, Inc.",0x004C,,false,
+2026-12-17T07:58:34.548Z,0b29c09449aeca61,Anona IPC E757,-101,-97,"70mai Co.,Ltd.",0x0909,,true,
+2026-12-17T07:58:36.363Z,0b29c09449aeca61,Anona IPC E757,-97,-97,"70mai Co.,Ltd.",0x0909,,true,
+2026-12-17T07:58:44.579Z,0b29c09449aeca61,Anona IPC E757,-100,-97,"70mai Co.,Ltd.",0x0909,,true,
