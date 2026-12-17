@@ -36,3 +36,6 @@ python3 tests/test_sanitized.py
 
 ## Boundaries
 Consent/privacy first; own-environment scan only; no tracking of other people; no deanonymization; simulated/educational interpretation labelled UNVERIFIED.
+
+## Intelligence Segment Pipeline
+`app.html` — models ALIGN/ATTACH/SEGMENT hashed identifier nodes, side-attached endpoint panel SIMULATED/DISABLED, forensics/labs/threats/stats dashboards from sanitized data, segment builder with local JSON export. No transmission.
