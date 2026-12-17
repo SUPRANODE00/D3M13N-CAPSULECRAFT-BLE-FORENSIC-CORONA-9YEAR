@@ -20,3 +20,6 @@ Screenshots contain phone status/navigation chrome and device identifiers. Per E
 
 ## Replay
 `app.html` Radar Replay canvas is a SIMULATED visualization from aggregate counts/RSSI bands, not live radar, not location, and tracks no one. `external_actions_enabled=false`.
+
+## Broadcom check
+No Broadcom manufacturer or Broadcom company ID appears in the sanitized CSV. Company IDs present: Apple `0x004C`, Telink `0x0211`, Samsung `0x0075`, 70mai `0x0909`, Unknown `0x6B53`, and blank. **No Broadcom connection is evidenced by this dataset.** Absence in one 10-second scan does not prove absence in the wider environment.
