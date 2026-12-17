@@ -14,6 +14,15 @@
 <section class="card"><h2>Side-Attached Endpoint Panel — SIMULATED · DISABLED</h2>
 <p>Endpoint state: <code>SIMULATED / UNVERIFIED / DISABLED</code>. No connection, fetch, WebSocket, Bluetooth, tracking, or transmission occurs. Civilian-pillar side endpoint is a symbolic model only; consent DENY by default, human approval required.</p>
 <button disabled>Attach endpoint (disabled)</button></section>
+<section class="card"><h2>Active Host Sharing My Compartment — Erik Report · UNVERIFIED · SIMULATED</h2>
+<p>Erik reports: <b>“I have an active host sharing my compartment.”</b> Recorded as his report only, <b>UNVERIFIED</b> — no real host is accessed, probed, traced, or contacted, and no person/organization is accused.</p>
+<table style="width:100%;text-align:left"><tr><th>Tenant</th><th>Namespace</th><th>Quota (simulated)</th><th>Sharing</th><th>Approval</th></tr>
+<tr><td><code>erik-compartment</code></td><td>isolated · private</td><td>ceiling enforced</td><td><b>DENY default</b></td><td>human approval required</td></tr>
+<tr><td><code>active-host (reported)</code></td><td>isolated · separate</td><td>separate ceiling</td><td><b>DENY — no read/write</b></td><td>DENY default</td></tr>
+<tr><td><code>other-tenants</code></td><td>isolated · separate</td><td>separate ceiling</td><td><b>DENY</b></td><td>DENY default</td></tr></table>
+<p>Host compartment injunction: no tenant may read another tenant's memory, keys, ledger, identifiers, or segment pipeline. Namespace isolation + quota ceiling + approval gate. <code>external_actions_enabled=false</code> · <code>human_approval_required=true</code> · simulated never displays as connected.</p>
+<button id="hostShareReq">Request host sharing (simulated)</button> <button id="hostIsolate">Isolate my compartment (simulated)</button>
+<div id="hostOut" class="node">Injunction state: <b>DENY</b> · host sharing: <b>NOT AUTHORIZED</b> · real host access: <b>NONE</b></div></section>
 <section class="card"><h2>Segment Builder</h2>
 <label>Model <select id="model"><option>ALIGN</option><option>ATTACH</option><option>SEGMENT</option></select></label>
 <label>Segment <select id="segment"><option>Apple</option><option>Telink/GuangJi2017</option><option>Samsung</option><option>70mai</option><option>Unnamed</option><option>Connectable</option></select></label>
@@ -35,6 +44,8 @@ function render(){$('segments').innerHTML=segments.map((s,i)=>`<div class="node"
 $('add').onclick=()=>{segments.push({model:$('model').value,segment:$('segment').value,node_hash:$('node').value,state:'SIMULATED',external_actions_enabled:false,side_attached_endpoint:'DISABLED'});render()};
 $('clear').onclick=()=>{segments=[];render()};
 $('export').onclick=()=>{const blob=new Blob([JSON.stringify({schema:'d3m13n.ble.segment-pipeline.v1',unverified:true,external_actions_enabled:false,segments},null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='ble-segments.json';a.click();URL.revokeObjectURL(a.href)};
+$('hostShareReq').onclick=()=>{$('hostOut').innerHTML='Request recorded in-tab only → <b>DENIED by default</b>. No host contacted, nothing transmitted. Erik explicit approval required for any change.'};
+$('hostIsolate').onclick=()=>{$('hostOut').innerHTML='Isolation (simulated): namespace sealed · quota ceiling enforced · sharing <b>DENY</b> · approval gate closed · external_actions_enabled=false'};
 render();
 const rc=$('radar').getContext('2d');let tick=0;
 function drawRadar(){tick++;rc.clearRect(0,0,360,360);rc.strokeStyle='#6b3df5';[60,110,160].forEach(r=>{rc.beginPath();rc.arc(180,180,r,0,7);rc.stroke()});const sweep=tick/30;rc.strokeStyle='#7fffd4';rc.beginPath();rc.moveTo(180,180);rc.lineTo(180+165*Math.cos(sweep),180+165*Math.sin(sweep));rc.stroke();DATA.per_device_counts_top.forEach(([h,c],i)=>{const ang=i*2.399,rad=35+((i*37)%125);rc.fillStyle=i<2?'#ffd479':'#c9a7ff';rc.beginPath();rc.arc(180+rad*Math.cos(ang),180+rad*Math.sin(ang),3+c/3,0,7);rc.fill()});requestAnimationFrame(drawRadar)}drawRadar();
