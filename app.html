@@ -10,6 +10,7 @@
 <section class="card"><h2>Labs Dashboard</h2><p>Models: <b>ALIGN</b> (manufacturer/name segment) → <b>ATTACH</b> (hashed identifier node) → <b>SEGMENT</b> (RSSI/connectable band) → <b>EXPORT</b> (JSON, local download).</p><div id="labs"></div></section>
 <section class="card"><h2>Threats Dashboard</h2><p>Descriptive flags only, not threat attribution:</p><ul><li>Unnamed advertisements: 66/100</li><li>Connectable: 59/100</li><li>Repeated hashed node max: 10 observations</li><li>Weak-signal majority: median RSSI -92 dBm</li></ul><p><small>Ambient consumer/beacon density is a plausible explanation. No deanonymization.</small></p></section>
 </div>
+<section class="card"><h2>Radar Replay — SIMULATED</h2><canvas id="radar" width="360" height="360" style="max-width:100%;background:#070312;border-radius:50%"></canvas><p>33 dev/51 adv → 43 dev/94 adv · closest Unknown -47/-49 dBm · GuangJi2017 -76 to -86 dBm. Aggregate replay only; masked IDs, no location/tracking. <a href="docs/radar-forensics.md" style="color:#7fffd4">Radar forensics note</a></p></section>
 <section class="card"><h2>Side-Attached Endpoint Panel — SIMULATED · DISABLED</h2>
 <p>Endpoint state: <code>SIMULATED / UNVERIFIED / DISABLED</code>. No connection, fetch, WebSocket, Bluetooth, tracking, or transmission occurs. Civilian-pillar side endpoint is a symbolic model only; consent DENY by default, human approval required.</p>
 <button disabled>Attach endpoint (disabled)</button></section>
@@ -35,4 +36,6 @@ $('add').onclick=()=>{segments.push({model:$('model').value,segment:$('segment')
 $('clear').onclick=()=>{segments=[];render()};
 $('export').onclick=()=>{const blob=new Blob([JSON.stringify({schema:'d3m13n.ble.segment-pipeline.v1',unverified:true,external_actions_enabled:false,segments},null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='ble-segments.json';a.click();URL.revokeObjectURL(a.href)};
 render();
+const rc=$('radar').getContext('2d');let tick=0;
+function drawRadar(){tick++;rc.clearRect(0,0,360,360);rc.strokeStyle='#6b3df5';[60,110,160].forEach(r=>{rc.beginPath();rc.arc(180,180,r,0,7);rc.stroke()});const sweep=tick/30;rc.strokeStyle='#7fffd4';rc.beginPath();rc.moveTo(180,180);rc.lineTo(180+165*Math.cos(sweep),180+165*Math.sin(sweep));rc.stroke();DATA.per_device_counts_top.forEach(([h,c],i)=>{const ang=i*2.399,rad=35+((i*37)%125);rc.fillStyle=i<2?'#ffd479':'#c9a7ff';rc.beginPath();rc.arc(180+rad*Math.cos(ang),180+rad*Math.sin(ang),3+c/3,0,7);rc.fill()});requestAnimationFrame(drawRadar)}drawRadar();
 </script></body></html>
